@@ -52,7 +52,7 @@ flowchart LR
 5. [[数学基础/托马斯微积分/知识点/Chapter 05 Integrals/MOC - Chapter 05 Integrals|Chapter 05 Integrals]] — 黎曼和、定积分、微积分基本定理与换元法。
 6. [[数学基础/托马斯微积分/知识点/Chapter 06 Applications of Definite Integrals/MOC - Chapter 06 Applications of Definite Integrals|Chapter 06 Applications of Definite Integrals]] — 体积、弧长、旋转曲面、功、流体力与质心。
 7. [[数学基础/托马斯微积分/知识点/Chapter 07 Transcendental Functions/MOC - Chapter 07 Transcendental Functions|Chapter 07 Transcendental Functions]] — 反函数、指数与对数、可分离方程、反三角与双曲函数。
-8. [[数学基础/托马斯微积分/知识点/Chapter 08 Techniques ofIntegration/MOC - Chapter 08 Techniques ofIntegration|Chapter 08 Techniques of Integration]] — 分部积分、三角积分、部分分式、反常积分与数值积分。
+8. [[MOC - Chapter 08 Techniques ofIntegration|Chapter 08 Techniques of Integration]] — 分部积分、三角积分、部分分式、反常积分与数值积分。
 9. [[数学基础/托马斯微积分/知识点/Chapter 09 First-Order Differential Equations/MOC - Chapter 09 First-Order Differential Equations|Chapter 09 First-Order Differential Equations]] — 斜率场、欧拉法、一阶方程模型与线性方程。
 
 ### 二、级数、参数曲线与空间几何
@@ -78,7 +78,7 @@ flowchart LR
 
 - [[数学基础/托马斯微积分/知识点/Appendix/A/MOC - Appendix A|Appendix A：基础理论补充]] — 实数、数学归纳法、解析几何、极限定理与若干证明。
 - [[数学基础/托马斯微积分/知识点/Appendix/B/MOC - Appendix B|Appendix B：多变量补充]] — 行列式、多元函数极值与梯度下降。
-- [[数学基础/托马斯微积分/知识点/A Brief Table of Integrals|A Brief Table of Integrals]] — 常用积分公式速查表。
+- [[A Brief Table of Integrals|A Brief Table of Integrals]] — 常用积分公式速查表。
 
 ## 全部知识点
 

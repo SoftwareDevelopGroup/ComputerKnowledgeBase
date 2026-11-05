@@ -22,7 +22,7 @@ created: 2026-08-24
 本章扩展微积分中的超越函数体系，连接反函数、对数、指数、反三角函数、双曲函数与可分离微分方程。
 
 > [!abstract] 章节导航
-> [[数学基础/托马斯微积分/MOC - 托马斯微积分|托马斯微积分总目录]] · [[数学基础/托马斯微积分/知识点/Chapter 06 Applications of Definite Integrals/MOC - Chapter 06 Applications of Definite Integrals|← 上一章]] · [[数学基础/托马斯微积分/知识点/Chapter 08 Techniques ofIntegration/MOC - Chapter 08 Techniques ofIntegration|下一章 →]]
+> [[数学基础/托马斯微积分/MOC - 托马斯微积分|托马斯微积分总目录]] · [[数学基础/托马斯微积分/知识点/Chapter 06 Applications of Definite Integrals/MOC - Chapter 06 Applications of Definite Integrals|← 上一章]] · [[MOC - Chapter 08 Techniques ofIntegration|下一章 →]]
 
 ## 学习路径
 

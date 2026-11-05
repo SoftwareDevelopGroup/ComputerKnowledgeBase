@@ -22,7 +22,7 @@ created: 2026-08-24
 本章从斜率场和数值近似理解一阶微分方程，进而研究线性方程、自治系统、应用模型和相平面。
 
 > [!abstract] 章节导航
-> [[数学基础/托马斯微积分/MOC - 托马斯微积分|托马斯微积分总目录]] · [[数学基础/托马斯微积分/知识点/Chapter 08 Techniques ofIntegration/MOC - Chapter 08 Techniques ofIntegration|← 上一章]] · [[数学基础/托马斯微积分/知识点/Chapter 10 Infinite Sequences and Series/MOC - Chapter 10 Infinite Sequences and Series|下一章 →]]
+> [[数学基础/托马斯微积分/MOC - 托马斯微积分|托马斯微积分总目录]] · [[MOC - Chapter 08 Techniques ofIntegration|← 上一章]] · [[数学基础/托马斯微积分/知识点/Chapter 10 Infinite Sequences and Series/MOC - Chapter 10 Infinite Sequences and Series|下一章 →]]
 
 ## 学习路径
 

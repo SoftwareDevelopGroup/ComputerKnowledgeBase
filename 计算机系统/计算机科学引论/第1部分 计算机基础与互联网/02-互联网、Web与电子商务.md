@@ -106,14 +106,14 @@ URL 是连接网络资源时指定的位置或地址。它至少包含两个基�
 - **域名 (Domain name)**：指示资源所在的特定地址。例如 `www.mtv.com`。
 - **顶级域名 (TLD, Top-Level Domain)**：域名中位于点号 `,` 之后的最后部分。它明确标识组织的类型：
 
-  | 顶级域名 (TLD) | 组织类型 |
-  | :--- | :--- |
-  | `.com` | 商业 (Commercial) |
-  | `.edu` | 教育 (Educational) |
-  | `.gov` | 政府 (Government) |
-  | `.mil` | 美国军方 (U.S. military) |
-  | `.net` | 网络 (Network) |
-  | `.org` | 组织 (Organization) |
+| 顶级域名 (TLD) | 组织类型 |
+| :--- | :--- |
+| `.com` | 商业 (Commercial) |
+| `.edu` | 教育 (Educational) |
+| `.gov` | 政府 (Government) |
+| `.mil` | 美国军方 (U.S. military) |
+| `.net` | 网络 (Network) |
+| `.org` | 组织 (Organization) |
   
 ### 4. Web 技术基础
 浏览器通过解释 HTML 格式化指令，将文档显示为 **网页 (Web page)**。网页包含信息以及链接到相关文档的 **超链接 (Hyperlinks)**。
