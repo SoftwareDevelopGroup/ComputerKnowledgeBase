@@ -11,10 +11,14 @@
             "id": "dfc0e7a5b4259b36",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "00 工具与工作流/Obsidian&Markdown基础/10 - 与其他工具集成.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "10 - 与其他工具集成"
             }
           }
         ]
@@ -157,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "编程与算法/CMake/CMake Tutorial/Step 0 开始之前.md",
+                "file": "00 工具与工作流/Obsidian&Markdown基础/10 - 与其他工具集成.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -210,6 +214,11 @@
   },
   "active": "72be7369643f5d60",
   "lastOpenFiles": [
+    "05 计算机系统/CMake/CMake Tutorial/Step 0 开始之前.md",
+    "05 计算机系统/CMake/CMake Tutorial",
+    "05 计算机系统/CMake",
+    "00 工具与工作流/Obsidian&Markdown基础/00 - MOC - Obsidian学习指南.md",
+    "编程与算法/CMake/CMake Tutorial/Step 0 开始之前.md",
     "sedcvS9vI",
     "MOC - 计算机知识体系.md",
     "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/Attachments/Pasted image 20260908225002.png",
@@ -250,12 +259,7 @@
     "09 应用与前沿/Digital Image Processing/知识点/Chapter 03 Intensity Transformations and Spatial Filtering",
     "09 应用与前沿/Digital Image Processing/知识点/Chapter 01 Introduction",
     "09 应用与前沿/Digital Image Processing/知识点",
-    "09 应用与前沿/Digital Image Processing",
     "07 数据与存储/数据库系统概念/第3部分 应用程序设计和开发/第08章 复杂数据类型/第08章 复杂数据类型.md",
-    "07 数据与存储/数据库系统概念/第3部分 应用程序设计和开发/第08章 复杂数据类型/Attachments",
-    "07 数据与存储/数据库系统概念/第2部分 数据库设计/第06章 使用E-R模型的数据库设计/Attachments",
-    "07 数据与存储/数据库系统概念/第2部分 数据库设计/第07章 关系数据库设计/第07章 关系数据库设计.md",
-    "07 数据与存储/数据库系统概念/第2部分 数据库设计/第06章 使用E-R模型的数据库设计/第06章 使用E-R模型的数据库设计.md",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
