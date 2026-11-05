@@ -214,6 +214,10 @@
   },
   "active": "72be7369643f5d60",
   "lastOpenFiles": [
+    "launcher/update-policy.json",
+    "launcher/manifest.json",
+    "launcher/plugin-lock.json",
+    "launcher",
     "05 计算机系统/CMake/CMake Tutorial/Step 0 开始之前.md",
     "05 计算机系统/CMake/CMake Tutorial",
     "05 计算机系统/CMake",
@@ -256,10 +260,6 @@
     "09 应用与前沿/Digital Image Processing/知识点/Chapter 01 Introduction/1.1 What is Digtial image Processing.md",
     "09 应用与前沿/Digital Image Processing/知识点/Chapter 01 Introduction/1.2 The Origins of Digtial image Processing.md",
     "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 03 Intensity Transformations and Spatial Filtering",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 01 Introduction",
-    "09 应用与前沿/Digital Image Processing/知识点",
-    "07 数据与存储/数据库系统概念/第3部分 应用程序设计和开发/第08章 复杂数据类型/第08章 复杂数据类型.md",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
