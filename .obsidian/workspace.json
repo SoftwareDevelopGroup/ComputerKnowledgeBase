@@ -20,8 +20,19 @@
               "icon": "lucide-file",
               "title": "10 - 与其他工具集成"
             }
+          },
+          {
+            "id": "d46a69d4e921b82e",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -176,8 +187,8 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-view"
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           },
           {
@@ -193,7 +204,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -214,17 +225,42 @@
   },
   "active": "72be7369643f5d60",
   "lastOpenFiles": [
-    "launcher/update-policy.json",
-    "launcher/manifest.json",
-    "launcher/plugin-lock.json",
-    "launcher",
-    "05 计算机系统/CMake/CMake Tutorial/Step 0 开始之前.md",
-    "05 计算机系统/CMake/CMake Tutorial",
-    "05 计算机系统/CMake",
-    "00 工具与工作流/Obsidian&Markdown基础/00 - MOC - Obsidian学习指南.md",
-    "编程与算法/CMake/CMake Tutorial/Step 0 开始之前.md",
-    "sedcvS9vI",
-    "MOC - 计算机知识体系.md",
+    "03 程序设计/Zig",
+    "03 程序设计/Rust",
+    "03 程序设计/Go",
+    "03 程序设计/Python",
+    "file:D:/题目/QWB2026_逆向与Pwn分享.md",
+    "IDA操作手册.md",
+    "数据库/知识点/第3章 SQL/MOC - 第3章.md",
+    "数据库/知识点/第3章 SQL",
+    "数据库/知识点",
+    "数据库/数据库课件知识整理/第8章数据库编程.md",
+    "数据库/数据库课件知识整理/第5章数据库完整性.md",
+    "数据库/数据库课件知识整理/第4章数据库安全性.md",
+    "数据库/数据库课件知识整理/3.4-3.7节.md",
+    "数据库/数据库课件知识整理/3.3数据查询.md",
+    "数据库/数据库课件知识整理/3.1节、3.2节PPT知识点总结.md",
+    "数据库/数据库课件知识整理",
+    "数据库/数据库复习题/试卷一样卷.md",
+    "数据库/数据库复习题/第7章-关系数据库规范化理论复习题.md",
+    "数据库/数据库复习题/数据库期末考试复习题库.md",
+    "数据库/数据库复习题/数据库复习题.md",
+    "数据库/数据库复习题/zhbti数据库原理复习题7.md",
+    "数据库/数据库复习题/zhbti数据库原理复习题6.md",
+    "数据库/数据库复习题/DBtest.md",
+    "数据库/数据库复习题",
+    "数据库/数据库复习试卷/习题四.md",
+    "数据库/数据库复习试卷/习题十.md",
+    "数据库/数据库复习试卷/习题六.md",
+    "数据库/数据库复习试卷/习题八.md",
+    "数据库/数据库复习试卷/习题七.md",
+    "数据库/数据库复习试卷/习题五.md",
+    "数据库/数据库复习试卷/习题二.md",
+    "数据库/数据库复习试卷/习题九.md",
+    "数据库/数据库复习试卷/习题三.md",
+    "数据库/数据库复习试卷",
+    "数据库/数据库原理习题集",
+    "数据库",
     "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/Attachments/Pasted image 20260908225002.png",
     "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/Attachments/Pasted image 20260908224946.png",
     "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/Attachments/Pasted image 20260908224919.png",
@@ -235,31 +271,6 @@
     "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/Attachments/Pasted image 20260908223358.png",
     "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/Attachments/Pasted image 20260908223346.png",
     "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/Attachments/Pasted image 20260908223335.png",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/Chapter 2 Problem.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/2.5 Some Basic Relationships Between Pixels.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/Attachments",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/2.6 Introduction to the Basic Mathematical Tools Used in Digital Image Processing.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/2.4 Image Sampling and Quantization.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/2.2 Light and the Electromagnetic Spectrum.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/2.3 Image Sensing and Acquisition.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals/2.1 Elements of Visual Perception.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 03 Intensity Transformations and Spatial Filtering/Chapter 3 Problem.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 03 Intensity Transformations and Spatial Filtering/Attachments",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 03 Intensity Transformations and Spatial Filtering/3.8 Combining Spatial Enhancement Methods.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 03 Intensity Transformations and Spatial Filtering/3.7 Highpass, Bandreject, and Bandpass Filters from Low-Pass Filters.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 03 Intensity Transformations and Spatial Filtering/3.6 Sharpening (Highpass) Spatial Filters.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 03 Intensity Transformations and Spatial Filtering/3.5 Smoothing (Lowpass) Spatial Filters.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 03 Intensity Transformations and Spatial Filtering/3.4 Fundamentals of Spatial Filtering.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 03 Intensity Transformations and Spatial Filtering/3.3 Histogram Processing.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 03 Intensity Transformations and Spatial Filtering/3.2 Some Basic Intensity Transformation Functions.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 01 Introduction/Attachments",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 03 Intensity Transformations and Spatial Filtering/3.1 Background.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 01 Introduction/1.5 Components of an Image Processing System.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 01 Introduction/1.4 Fundamental Steps in Digital Image Processing.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 01 Introduction/1.3 Examples of Fields that use Digtial image Processing.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 01 Introduction/1.1 What is Digtial image Processing.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 01 Introduction/1.2 The Origins of Digtial image Processing.md",
-    "09 应用与前沿/Digital Image Processing/知识点/Chapter 02 Digital Image Fundamentals",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
