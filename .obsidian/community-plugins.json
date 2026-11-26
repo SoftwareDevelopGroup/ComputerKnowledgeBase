@@ -1,9 +1,9 @@
 [
-  "obsidian-git",
+  "callout-studio",
+  "oz-clear-unused-images",
   "dataview",
   "tag-wrangler",
   "obsidian-latex-suite",
   "obsidian-tikzjax",
-  "code-styler",
-  "oz-clear-unused-images"
+  "shiki-highlighter"
 ]

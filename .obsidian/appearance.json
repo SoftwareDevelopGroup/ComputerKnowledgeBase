@@ -9,5 +9,6 @@
   ],
   "baseFontSizeAction": true,
   "baseFontSize": 15,
-  "accentColor": "#2e9aff"
+  "accentColor": "#2e9aff",
+  "showRibbon": true
 }
