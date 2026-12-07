@@ -113,15 +113,18 @@
 }
 
 .markdown-preview-view.network-note table {
-  display: table;
   width: 100%;
   margin: 1.35em 0 1.8em;
   border-collapse: separate;
   border-spacing: 0;
-  overflow: hidden;
   border: 1px solid var(--network-border);
   border-radius: 9px;
   box-shadow: 0 3px 12px color-mix(in srgb, var(--background-modifier-box-shadow) 18%, transparent);
+}
+
+.markdown-preview-view.network-note table:not(.ge-note-table) {
+  display: table;
+  overflow: hidden;
 }
 
 .markdown-preview-view.network-note th {
@@ -152,8 +155,11 @@
 
 .markdown-preview-view.network-note pre,
 .markdown-preview-view.network-note .math-block {
-  overflow-x: auto;
   border-radius: 9px;
+}
+
+.markdown-preview-view.network-note pre {
+  overflow-x: auto;
 }
 
 .markdown-preview-view.network-note code:not(pre code) {
@@ -196,7 +202,7 @@
     font-size: 1.35em;
   }
 
-  .markdown-preview-view.network-note table {
+  .markdown-preview-view.network-note table:not(.ge-note-table) {
     display: block;
     overflow-x: auto;
     white-space: nowrap;

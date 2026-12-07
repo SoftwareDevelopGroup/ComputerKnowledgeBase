@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="775" height="305" viewBox="0 0 775 305" role="img">
+<title>混合索引中直接地址和三级间接地址的查找层数</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#52657c"/></marker></defs>
+<rect width="100%" height="100%" rx="10" fill="#f8fafc"/>
+<g fill="#172b42" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="24" y="18" width="156" height="36" rx="5" fill="#d8e9ff" stroke="#52657c"/><text x="102" y="36" dominant-baseline="middle" text-anchor="middle" font-size="15">FCB 地址项</text>
+<rect x="24" y="68" width="156" height="36" rx="5" fill="#d8e9ff" stroke="#52657c"/><text x="102" y="86" dominant-baseline="middle" text-anchor="middle" font-size="15">直接地址 × 10</text>
+<polyline points="180,86 649,86" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="649" y="68" width="95" height="36" rx="5" fill="#d5f2e3" stroke="#52657c"/><text x="696.5" y="86" dominant-baseline="middle" text-anchor="middle" font-size="15">数据块</text>
+<rect x="24" y="119" width="156" height="36" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="102" y="137" dominant-baseline="middle" text-anchor="middle" font-size="15">一级间接地址</text>
+<polyline points="180,137 249,137" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="249" y="119" width="95" height="36" rx="5" fill="#ffe9bc" stroke="#52657c"/><text x="296.5" y="137" dominant-baseline="middle" text-anchor="middle" font-size="15">索引块</text>
+<polyline points="344,137 649,137" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="649" y="119" width="95" height="36" rx="5" fill="#d5f2e3" stroke="#52657c"/><text x="696.5" y="137" dominant-baseline="middle" text-anchor="middle" font-size="15">数据块</text>
+<rect x="24" y="170" width="156" height="36" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="102" y="188" dominant-baseline="middle" text-anchor="middle" font-size="15">二级间接地址</text>
+<polyline points="180,188 249,188" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="249" y="170" width="95" height="36" rx="5" fill="#ffe9bc" stroke="#52657c"/><text x="296.5" y="188" dominant-baseline="middle" text-anchor="middle" font-size="15">索引块</text>
+<polyline points="344,188 376,188" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="376" y="170" width="95" height="36" rx="5" fill="#ffe9bc" stroke="#52657c"/><text x="423.5" y="188" dominant-baseline="middle" text-anchor="middle" font-size="15">索引块</text>
+<polyline points="471,188 649,188" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="649" y="170" width="95" height="36" rx="5" fill="#d5f2e3" stroke="#52657c"/><text x="696.5" y="188" dominant-baseline="middle" text-anchor="middle" font-size="15">数据块</text>
+<rect x="24" y="221" width="156" height="36" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="102" y="239" dominant-baseline="middle" text-anchor="middle" font-size="15">三级间接地址</text>
+<polyline points="180,239 249,239" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="249" y="221" width="95" height="36" rx="5" fill="#ffe9bc" stroke="#52657c"/><text x="296.5" y="239" dominant-baseline="middle" text-anchor="middle" font-size="15">索引块</text>
+<polyline points="344,239 376,239" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="376" y="221" width="95" height="36" rx="5" fill="#ffe9bc" stroke="#52657c"/><text x="423.5" y="239" dominant-baseline="middle" text-anchor="middle" font-size="15">索引块</text>
+<polyline points="471,239 503,239" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="503" y="221" width="95" height="36" rx="5" fill="#ffe9bc" stroke="#52657c"/><text x="550.5" y="239" dominant-baseline="middle" text-anchor="middle" font-size="15">索引块</text>
+<polyline points="598,239 649,239" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="649" y="221" width="95" height="36" rx="5" fill="#d5f2e3" stroke="#52657c"/><text x="696.5" y="239" dominant-baseline="middle" text-anchor="middle" font-size="15">数据块</text>
+<text x="396" y="280" dominant-baseline="middle" text-anchor="middle" font-size="14">每个索引块最多容纳 128 个盘块地址</text>
+</g>
+</svg>

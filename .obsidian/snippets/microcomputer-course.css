@@ -92,17 +92,20 @@
 
 /* 宽表格保持自然列宽并横向滚动，避免 Obsidian 把单元格压到无法阅读。 */
 .markdown-preview-view.microcomputer-course table {
-  display: block;
   width: max-content;
   min-width: 100%;
-  max-width: 100%;
   margin: 1.35em 0 1.8em;
-  overflow-x: auto;
   border: 1px solid var(--micro-border);
   border-radius: 9px;
   border-collapse: separate;
   border-spacing: 0;
   box-shadow: 0 3px 12px color-mix(in srgb, var(--background-modifier-box-shadow) 18%, transparent);
+}
+
+.markdown-preview-view.microcomputer-course table:not(.ge-note-table) {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 .markdown-preview-view.microcomputer-course th {
@@ -154,8 +157,12 @@
 .markdown-preview-view.microcomputer-course pre,
 .markdown-preview-view.microcomputer-course .math-block,
 .markdown-preview-view.microcomputer-course .mermaid {
-  overflow-x: auto;
   border-radius: 9px;
+}
+
+.markdown-preview-view.microcomputer-course pre,
+.markdown-preview-view.microcomputer-course .mermaid {
+  overflow-x: auto;
 }
 
 .markdown-preview-view.microcomputer-course .mermaid {

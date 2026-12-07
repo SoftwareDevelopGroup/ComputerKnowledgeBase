@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="340" viewBox="0 0 550 340" role="img">
+<title>三个目录通过目录项指向同一文件 E</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#52657c"/></marker></defs>
+<rect width="100%" height="100%" rx="10" fill="#f8fafc"/>
+<g fill="#172b42" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="229" y="18" width="92" height="35" rx="5" fill="#d8e9ff" stroke="#52657c"/><text x="275" y="35.5" dominant-baseline="middle" text-anchor="middle" font-size="15">A</text>
+<polyline points="275,53 275,78" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="229" y="78" width="92" height="35" rx="5" fill="#d8e9ff" stroke="#52657c"/><text x="275" y="95.5" dominant-baseline="middle" text-anchor="middle" font-size="15">B</text>
+<polyline points="275,113 108,148" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="275,113 275,148" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="275,113 442,148" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="62" y="148" width="92" height="35" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="108" y="165.5" dominant-baseline="middle" text-anchor="middle" font-size="15">Wang</text>
+<rect x="229" y="148" width="92" height="35" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="275" y="165.5" dominant-baseline="middle" text-anchor="middle" font-size="15">Zhang</text>
+<rect x="396" y="148" width="92" height="35" rx="5" fill="#d8e9ff" stroke="#52657c"/><text x="442" y="165.5" dominant-baseline="middle" text-anchor="middle" font-size="15">C</text>
+<polyline points="108,183 108,215" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="62" y="215" width="92" height="35" rx="5" fill="#d8e9ff" stroke="#52657c"/><text x="108" y="232.5" dominant-baseline="middle" text-anchor="middle" font-size="15">D</text>
+<polyline points="108,250 229,288" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="275,183 275,270" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="442,183 321,288" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="229" y="270" width="92" height="35" rx="5" fill="#d5f2e3" stroke="#52657c"/><text x="275" y="287.5" dominant-baseline="middle" text-anchor="middle" font-size="15">E</text>
+</g>
+</svg>

@@ -61,6 +61,17 @@
   color: var(--text-normal);
 }
 
+.markdown-preview-view.os-note.os-compact-headings :is(h1, h2, h3, h4, h5, h6) {
+  margin-block-end: 0.25em;
+}
+
+.markdown-preview-view.os-note.os-compact-headings
+  :is(h1, h2, h3, h4, h5, h6) + p,
+.markdown-preview-view.os-note.os-compact-headings
+  :is(.el-h1, .el-h2, .el-h3, .el-h4, .el-h5, .el-h6) + .el-p > p:first-child {
+  margin-block-start: 0.25em;
+}
+
 .markdown-preview-view.os-note p,
 .markdown-preview-view.os-note li {
   line-height: 1.8;
@@ -96,15 +107,18 @@
 }
 
 .markdown-preview-view.os-note table {
-  display: table;
   width: 100%;
   margin: 1.35em 0 1.8em;
   border-collapse: separate;
   border-spacing: 0;
-  overflow: hidden;
   border: 1px solid var(--os-border);
   border-radius: 9px;
   box-shadow: 0 3px 12px color-mix(in srgb, var(--background-modifier-box-shadow) 17%, transparent);
+}
+
+.markdown-preview-view.os-note table:not(.ge-note-table) {
+  display: table;
+  overflow: hidden;
 }
 
 .markdown-preview-view.os-note th {
@@ -136,8 +150,12 @@
 .markdown-preview-view.os-note pre,
 .markdown-preview-view.os-note .math-block,
 .markdown-preview-view.os-note .mermaid {
-  overflow-x: auto;
   border-radius: 9px;
+}
+
+.markdown-preview-view.os-note pre,
+.markdown-preview-view.os-note .mermaid {
+  overflow-x: auto;
 }
 
 .markdown-preview-view.os-note code:not(pre code) {
@@ -159,7 +177,7 @@
     font-size: 1.35em;
   }
 
-  .markdown-preview-view.os-note table {
+  .markdown-preview-view.os-note table:not(.ge-note-table) {
     display: block;
     overflow-x: auto;
     white-space: nowrap;

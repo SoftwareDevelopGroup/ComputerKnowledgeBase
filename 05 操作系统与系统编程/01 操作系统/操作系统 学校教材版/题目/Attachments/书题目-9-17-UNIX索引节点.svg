@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="396" viewBox="0 0 800 396" role="img">
+<title>inode 的直接、一级和二级间接盘块地址</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#52657c"/></marker></defs>
+<rect width="100%" height="100%" rx="10" fill="#f8fafc"/>
+<g fill="#172b42" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="96.5" y="34" dominant-baseline="middle" text-anchor="middle" font-size="15" font-weight="700">索引节点</text>
+<rect x="18" y="50" width="157" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="28" y="62" dominant-baseline="middle" text-anchor="start" font-size="13">i.addr(0)</text>
+<text x="163" y="62" dominant-baseline="middle" text-anchor="end" font-size="13">4096</text>
+<rect x="18" y="74" width="157" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="28" y="86" dominant-baseline="middle" text-anchor="start" font-size="13">i.addr(1)</text>
+<text x="163" y="86" dominant-baseline="middle" text-anchor="end" font-size="13">135</text>
+<rect x="18" y="98" width="157" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="28" y="110" dominant-baseline="middle" text-anchor="start" font-size="13">i.addr(2)</text>
+<text x="163" y="110" dominant-baseline="middle" text-anchor="end" font-size="13">192</text>
+<rect x="18" y="122" width="157" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="28" y="134" dominant-baseline="middle" text-anchor="start" font-size="13">i.addr(3)</text>
+<text x="163" y="134" dominant-baseline="middle" text-anchor="end" font-size="13">0</text>
+<rect x="18" y="146" width="157" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="28" y="158" dominant-baseline="middle" text-anchor="start" font-size="13">i.addr(4)</text>
+<text x="163" y="158" dominant-baseline="middle" text-anchor="end" font-size="13">3</text>
+<rect x="18" y="170" width="157" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="28" y="182" dominant-baseline="middle" text-anchor="start" font-size="13">i.addr(5)</text>
+<text x="163" y="182" dominant-baseline="middle" text-anchor="end" font-size="13">123</text>
+<rect x="18" y="194" width="157" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="28" y="206" dominant-baseline="middle" text-anchor="start" font-size="13">i.addr(6)</text>
+<text x="163" y="206" dominant-baseline="middle" text-anchor="end" font-size="13">245</text>
+<rect x="18" y="218" width="157" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="28" y="230" dominant-baseline="middle" text-anchor="start" font-size="13">i.addr(7)</text>
+<text x="163" y="230" dominant-baseline="middle" text-anchor="end" font-size="13">111</text>
+<rect x="18" y="242" width="157" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="28" y="254" dominant-baseline="middle" text-anchor="start" font-size="13">i.addr(8)</text>
+<text x="163" y="254" dominant-baseline="middle" text-anchor="end" font-size="13">367</text>
+<rect x="18" y="266" width="157" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="28" y="278" dominant-baseline="middle" text-anchor="start" font-size="13">i.addr(9)</text>
+<text x="163" y="278" dominant-baseline="middle" text-anchor="end" font-size="13">6</text>
+<rect x="18" y="290" width="157" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="28" y="302" dominant-baseline="middle" text-anchor="start" font-size="13">i.addr(10)</text>
+<text x="163" y="302" dominant-baseline="middle" text-anchor="end" font-size="13">428</text>
+<rect x="18" y="314" width="157" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="28" y="326" dominant-baseline="middle" text-anchor="start" font-size="13">i.addr(11)</text>
+<text x="163" y="326" dominant-baseline="middle" text-anchor="end" font-size="13">9123</text>
+<rect x="18" y="338" width="157" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="28" y="350" dominant-baseline="middle" text-anchor="start" font-size="13">i.addr(12)</text>
+<text x="163" y="350" dominant-baseline="middle" text-anchor="end" font-size="13">8034</text>
+<text x="312.5" y="34" dominant-baseline="middle" text-anchor="middle" font-size="15" font-weight="700">一级索引块 428</text>
+<rect x="244" y="50" width="137" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="254" y="62" dominant-baseline="middle" text-anchor="start" font-size="13">0</text>
+<text x="369" y="62" dominant-baseline="middle" text-anchor="end" font-size="13">100</text>
+<rect x="244" y="74" width="137" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="254" y="86" dominant-baseline="middle" text-anchor="start" font-size="13">1</text>
+<text x="369" y="86" dominant-baseline="middle" text-anchor="end" font-size="13">34</text>
+<rect x="244" y="98" width="137" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="254" y="110" dominant-baseline="middle" text-anchor="start" font-size="13">2</text>
+<text x="369" y="110" dominant-baseline="middle" text-anchor="end" font-size="13">35</text>
+<rect x="244" y="122" width="137" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="254" y="134" dominant-baseline="middle" text-anchor="start" font-size="13">3</text>
+<text x="369" y="134" dominant-baseline="middle" text-anchor="end" font-size="13">70</text>
+<rect x="244" y="146" width="137" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="254" y="158" dominant-baseline="middle" text-anchor="start" font-size="13">4</text>
+<text x="369" y="158" dominant-baseline="middle" text-anchor="end" font-size="13">75</text>
+<rect x="244" y="170" width="137" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="254" y="182" dominant-baseline="middle" text-anchor="start" font-size="13">5</text>
+<text x="369" y="182" dominant-baseline="middle" text-anchor="end" font-size="13">98</text>
+<rect x="244" y="194" width="137" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="254" y="206" dominant-baseline="middle" text-anchor="start" font-size="13">6</text>
+<text x="369" y="206" dominant-baseline="middle" text-anchor="end" font-size="13">181</text>
+<rect x="244" y="218" width="137" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="254" y="230" dominant-baseline="middle" text-anchor="start" font-size="13">7</text>
+<text x="369" y="230" dominant-baseline="middle" text-anchor="end" font-size="13">633</text>
+<rect x="244" y="242" width="137" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="254" y="254" dominant-baseline="middle" text-anchor="start" font-size="13">…</text>
+<text x="369" y="254" dominant-baseline="middle" text-anchor="end" font-size="13">…</text>
+<text x="519" y="150" dominant-baseline="middle" text-anchor="middle" font-size="15" font-weight="700">二级索引块 9123</text>
+<rect x="453" y="166" width="132" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="463" y="178" dominant-baseline="middle" text-anchor="start" font-size="13">0</text>
+<text x="573" y="178" dominant-baseline="middle" text-anchor="end" font-size="13">331</text>
+<rect x="453" y="190" width="132" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="463" y="202" dominant-baseline="middle" text-anchor="start" font-size="13">1</text>
+<text x="573" y="202" dominant-baseline="middle" text-anchor="end" font-size="13">82</text>
+<rect x="453" y="214" width="132" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="463" y="226" dominant-baseline="middle" text-anchor="start" font-size="13">2</text>
+<text x="573" y="226" dominant-baseline="middle" text-anchor="end" font-size="13">162</text>
+<rect x="453" y="238" width="132" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="463" y="250" dominant-baseline="middle" text-anchor="start" font-size="13">…</text>
+<text x="573" y="250" dominant-baseline="middle" text-anchor="end" font-size="13">…</text>
+<rect x="453" y="262" width="132" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="463" y="274" dominant-baseline="middle" text-anchor="start" font-size="13">255</text>
+<text x="573" y="274" dominant-baseline="middle" text-anchor="end" font-size="13">1146</text>
+<text x="711.5" y="34" dominant-baseline="middle" text-anchor="middle" font-size="15" font-weight="700">索引块 331</text>
+<rect x="642" y="50" width="139" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="652" y="62" dominant-baseline="middle" text-anchor="start" font-size="13">…</text>
+<text x="769" y="62" dominant-baseline="middle" text-anchor="end" font-size="13">…</text>
+<rect x="642" y="74" width="139" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="652" y="86" dominant-baseline="middle" text-anchor="start" font-size="13">143</text>
+<text x="769" y="86" dominant-baseline="middle" text-anchor="end" font-size="13">342</text>
+<rect x="642" y="98" width="139" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="652" y="110" dominant-baseline="middle" text-anchor="start" font-size="13">144</text>
+<text x="769" y="110" dominant-baseline="middle" text-anchor="end" font-size="13">335</text>
+<rect x="642" y="122" width="139" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="652" y="134" dominant-baseline="middle" text-anchor="start" font-size="13">145</text>
+<text x="769" y="134" dominant-baseline="middle" text-anchor="end" font-size="13">984</text>
+<rect x="642" y="146" width="139" height="24" rx="0" fill="#ffffff" stroke="#52657c"/>
+<text x="652" y="158" dominant-baseline="middle" text-anchor="start" font-size="13">…</text>
+<text x="769" y="158" dominant-baseline="middle" text-anchor="end" font-size="13">…</text>
+<rect x="642" y="170" width="139" height="24" rx="0" fill="#f0f5fc" stroke="#52657c"/>
+<text x="652" y="182" dominant-baseline="middle" text-anchor="start" font-size="13">255</text>
+<text x="769" y="182" dominant-baseline="middle" text-anchor="end" font-size="13">198</text>
+<polyline points="175,302 205,302 205,62 244,62" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="175,326 418,326 418,178 453,178" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="585,178 614,178 614,62 642,62" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+</g>
+</svg>

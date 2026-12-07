@@ -27,7 +27,7 @@ metadata:
 
 ## 核心版式
 
-- Frontmatter 的 `chapter`、`section` 使用带编号和名称的引号字符串。保留已有 `created`，按本次整理更新 `updated`。`cssclasses` 从同课程已用且实际启用的片段中取值，找不到可省略。缺失字段优先由同课程和目录推断，回复说明采用的假设。模板及字段约定见 [版式参考](references/vault-conventions.md)。
+- Frontmatter 的 `chapter`、`section` 使用带编号和名称的引号字符串（章为“第N章 章名”，附录为“附录A 实验”）。保留已有 `created`，按本次整理更新 `updated`。`cssclasses` 从同课程已用且实际启用的片段中取值，找不到可省略。缺失字段优先由同课程和目录推断，回复说明采用的假设。模板及字段约定见 [版式参考](references/vault-conventions.md)。
 - H1 使用节名，原有总起段紧随其后。用 `##`、`###`、`####` 对应原书层级，保留原编号。标题紧接正文，相邻的同级 `（1）（2）` 标题块紧凑排版。
 - 例题使用 `> [!example]`，标题保留原题号与题名，块内已有的 **题目解析**、**解** 用粗体。代码用带语言标记的围栏，块内每行带引用前缀。定义、提醒等按语义加 callout，标题沿用原文或用中性短语。
 - 有可对照属性的并列项可整理成表格。保留完整数据和题注，跨列表头把分组名并入相应列。双链指向库中实际存在的笔记，表格内别名使用 `\|`。术语首次出现可按同课程格式加粗，如 `**术语**（English）的`。
@@ -40,6 +40,28 @@ metadata:
 
 ## 校验和交付
 
-写后对照原稿检查小节、例题、表格数据行、图位与题注、脚注、公式编号及文件结尾。长稿写后读回分段交界处和结尾。用 [校验脚本](scripts/check_note.py) 检查可机械判断的问题。原稿如果也用 `\tag{…}`，用 `--source` 比对式号顺序和缺项。原稿使用纸本式号时，逐项核对实际编号。
+写后对照原稿检查小节、例题、表格数据行、图位与题注、脚注、公式编号及文件结尾。长稿写后读回分段交界处和结尾。
+
+用 [校验脚本](scripts/check_note.py) 做机械检查：
+
+```bash
+python .agents/skills/course-note-refactor/scripts/check_note.py "笔记.md"
+python .agents/skills/course-note-refactor/scripts/check_note.py "笔记.md" --source "原稿.md"
+python .agents/skills/course-note-refactor/scripts/check_note.py "笔记.md" --vault "D:\Obsidian\ComputerKnowledgeBase"
+```
+
+脚本的检查项：
+
+- Frontmatter：存在且闭合；chapter/section 必须为带引号的字符串（chapter 含“第N章 章名”或“附录A 名称”）；created/updated 为 YYYY-MM-DD 且 updated 不早于 created；order 为整数；prerequisites 写成 `[]` 或引号包裹的双链列表。缺省字段不检查。
+- 标题：至多一个一级标题，且位于二级标题之前。
+- 间距：四级及更深标题后不得有空行（标题紧接正文）；相邻同级编号项（`（1）`→`（2）`）之间不得有空行；五级编号标题块（`##### （1）…`）之间不得有空行。
+- 代码：围栏必须闭合、起始围栏带语言标记；callout 内的围栏随引用前缀判定。
+- 公式：行内 `$…$` 与块级 `$$…$$` 的定界符、花括号配对；块级公式前后必须留空行；`--source` 比对 `\tag{…}` 式号顺序。
+- 脚注：引用与定义配对、重复定义、按首次引用顺序编号、定义集中在文末。
+- 表格：各行列数与表头一致。
+- 方括号：正文裸露的 `[` 必须转义；图占位、脚注、双链、链接和 callout 标记除外。
+- `--vault`：双链、`![[嵌入]]` 与 Frontmatter 里的前置双链必须指向库中真实存在的笔记或文件。
+
+脚本只做机械判定；例题 callout、题注位置、图位与原文一致性、术语和数值仍需人工对照原稿。
 
 在回复中按位置列出更正、补字、去重、图位移动等可追溯改动及依据。重复的排版操作可归并说明，并汇总就近标注的疑点与元数据假设。交付说明写在回复中，库内不留备份副本。

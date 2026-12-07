@@ -1,0 +1,9 @@
+{
+  "id": "general-enhancement",
+  "name": "General Enhancement",
+  "version": "0.1.0",
+  "minAppVersion": "1.15.1",
+  "description": "按需启用的 Obsidian 桌面端日常工作流增强功能。",
+  "author": "HuaJiahao",
+  "isDesktopOnly": true
+}

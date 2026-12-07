@@ -216,7 +216,6 @@
 
 .markdown-preview-view.data-structure-note pre code {
   line-height: 1.65;
-  tab-size: 4;
 }
 
 .markdown-preview-view.data-structure-note code:not(pre code) {
@@ -230,7 +229,6 @@
 .markdown-preview-view.data-structure-note .math-block {
   margin: 1.25em 0;
   padding: 0.72em 1em;
-  overflow-x: auto;
   border: 1px solid var(--ds-border);
   border-radius: 10px;
   background: color-mix(in srgb, var(--background-secondary) 42%, transparent);
@@ -238,17 +236,19 @@
 
 /* 对比表格：全宽、斑马纹、强调表头；窄屏自动横向滚动。 */
 .markdown-preview-view.data-structure-note table {
-  display: block;
   width: 100%;
-  max-width: 100%;
   margin: 1.35em 0 1.85em;
-  overflow-x: auto;
   border-collapse: separate;
   border-spacing: 0;
-  overflow: hidden;
   border: 1px solid var(--ds-border);
   border-radius: 11px;
   box-shadow: 0 4px 16px color-mix(in srgb, var(--background-modifier-box-shadow) 18%, transparent);
+}
+
+.markdown-preview-view.data-structure-note table:not(.ge-note-table) {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
 }
 
 .markdown-preview-view.data-structure-note th {
@@ -298,7 +298,7 @@
   box-shadow: var(--ds-shadow);
 }
 
-.markdown-preview-view.data-structure-note p:has(> .image-embed) {
+.markdown-preview-view.data-structure-note p:has(> .image-embed:not(.ge-image-unit)) {
   text-align: center;
 }
 

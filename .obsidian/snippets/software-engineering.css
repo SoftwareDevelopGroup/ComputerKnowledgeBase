@@ -1,0 +1,438 @@
+/*
+ * 软件工程课程阅读样式
+ * 仅作用于 Frontmatter 含 software-engineering-note / software-engineering-exercises 的笔记。
+ */
+
+.markdown-preview-view.software-engineering-note,
+.markdown-source-view.software-engineering-note,
+.markdown-preview-view.software-engineering-exercises,
+.markdown-source-view.software-engineering-exercises {
+  --se-accent: color-mix(in srgb, var(--interactive-accent) 74%, var(--color-cyan));
+  --se-accent-2: color-mix(in srgb, var(--interactive-accent) 58%, var(--color-purple));
+  --se-soft: color-mix(in srgb, var(--se-accent) 10%, transparent);
+  --se-soft-strong: color-mix(in srgb, var(--se-accent) 16%, transparent);
+  --se-border: color-mix(in srgb, var(--text-muted) 24%, transparent);
+  --se-border-strong: color-mix(in srgb, var(--se-accent) 32%, var(--se-border));
+  --se-surface: color-mix(in srgb, var(--background-secondary) 60%, transparent);
+  --se-shadow: 0 10px 28px color-mix(in srgb, var(--background-modifier-box-shadow) 30%, transparent);
+}
+
+.markdown-preview-view.software-engineering-note .markdown-preview-sizer,
+.markdown-preview-view.software-engineering-exercises .markdown-preview-sizer {
+  padding-bottom: 14vh;
+}
+
+/* 阅读视图隐藏重复的文件名与属性面板；编辑视图保留属性。 */
+.markdown-preview-view.software-engineering-note .inline-title,
+.markdown-preview-view.software-engineering-note .metadata-container,
+.markdown-preview-view.software-engineering-exercises .inline-title,
+.markdown-preview-view.software-engineering-exercises .metadata-container {
+  display: none;
+}
+
+.markdown-source-view.software-engineering-note .metadata-container,
+.markdown-source-view.software-engineering-exercises .metadata-container {
+  margin: 0.6rem 0 1.2rem;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--se-border);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--background-secondary) 52%, transparent);
+}
+
+.markdown-source-view.software-engineering-note .cm-line,
+.markdown-source-view.software-engineering-exercises .cm-line {
+  line-height: 1.76;
+}
+
+/* 标题：一级标题承担章身份，二级标题切分知识块，三级标题标记局部主题。 */
+.markdown-preview-view.software-engineering-note h1,
+.markdown-source-view.software-engineering-note .HyperMD-header-1,
+.markdown-preview-view.software-engineering-exercises h1,
+.markdown-source-view.software-engineering-exercises .HyperMD-header-1 {
+  position: relative;
+  margin-top: 0.55em;
+  margin-bottom: 1.05em;
+  padding: 0 0 0.5em;
+  border-bottom: 1px solid var(--se-border);
+  color: color-mix(in srgb, var(--text-normal) 80%, var(--se-accent));
+  font-weight: 760;
+  letter-spacing: 0.035em;
+  line-height: 1.28;
+}
+
+.markdown-preview-view.software-engineering-note h1::after,
+.markdown-preview-view.software-engineering-exercises h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: min(34%, 220px);
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--se-accent), var(--se-accent-2));
+}
+
+.markdown-preview-view.software-engineering-note h2,
+.markdown-source-view.software-engineering-note .HyperMD-header-2 {
+  margin-top: 2.2em;
+  margin-bottom: 0.9em;
+  padding: 0.5em 0.72em;
+  border-left: 5px solid var(--se-accent);
+  border-bottom: 1px solid var(--se-border);
+  border-radius: 0 10px 10px 0;
+  background: linear-gradient(90deg, var(--se-soft-strong), var(--se-soft) 46%, transparent 88%);
+  color: var(--text-normal);
+  font-weight: 720;
+  letter-spacing: 0.025em;
+  line-height: 1.36;
+}
+
+.markdown-preview-view.software-engineering-note h3,
+.markdown-source-view.software-engineering-note .HyperMD-header-3 {
+  margin-top: 1.95em;
+  margin-bottom: 0.72em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px dashed var(--se-border-strong);
+  color: color-mix(in srgb, var(--text-normal) 88%, var(--se-accent));
+  font-weight: 680;
+}
+
+.markdown-preview-view.software-engineering-note h4,
+.markdown-source-view.software-engineering-note .HyperMD-header-4 {
+  margin-top: 1.65em;
+  padding-left: 0.62em;
+  border-left: 3px solid color-mix(in srgb, var(--se-accent-2) 72%, transparent);
+  color: color-mix(in srgb, var(--text-normal) 90%, var(--se-accent-2));
+  font-weight: 680;
+}
+
+.markdown-preview-view.software-engineering-note h5,
+.markdown-preview-view.software-engineering-note h6 {
+  margin-top: 1.5em;
+  color: var(--text-normal);
+}
+
+/* 正文：中文长段落适度增加行距，便于追踪。 */
+.markdown-preview-view.software-engineering-note p,
+.markdown-preview-view.software-engineering-note li,
+.markdown-preview-view.software-engineering-exercises p,
+.markdown-preview-view.software-engineering-exercises li {
+  line-height: 1.82;
+  letter-spacing: 0.008em;
+}
+
+.markdown-preview-view.software-engineering-note p {
+  margin-block: 0.78em;
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+
+.markdown-preview-view.software-engineering-note li + li,
+.markdown-preview-view.software-engineering-exercises li + li {
+  margin-top: 0.28em;
+}
+
+.markdown-preview-view.software-engineering-note ul,
+.markdown-preview-view.software-engineering-note ol,
+.markdown-preview-view.software-engineering-exercises ul,
+.markdown-preview-view.software-engineering-exercises ol {
+  padding-inline-start: 1.65em;
+}
+
+.markdown-preview-view.software-engineering-note li::marker,
+.markdown-preview-view.software-engineering-exercises li::marker {
+  color: var(--se-accent);
+  font-weight: 700;
+}
+
+.markdown-preview-view.software-engineering-note strong,
+.markdown-preview-view.software-engineering-exercises strong {
+  color: color-mix(in srgb, var(--text-normal) 82%, var(--se-accent));
+  font-weight: 700;
+}
+
+.markdown-preview-view.software-engineering-note a.internal-link,
+.markdown-preview-view.software-engineering-exercises a.internal-link {
+  font-weight: 560;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in srgb, var(--link-color) 42%, transparent);
+}
+
+/* Callout 统一外观：定义、重点、例题、提醒、小结各自有稳定的语义色。 */
+.markdown-preview-view.software-engineering-note .callout,
+.markdown-source-view.software-engineering-note .callout,
+.markdown-preview-view.software-engineering-exercises .callout,
+.markdown-source-view.software-engineering-exercises .callout {
+  margin: 1.35em 0;
+  border-width: 1px 1px 1px 4px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px color-mix(in srgb, var(--background-modifier-box-shadow) 20%, transparent);
+}
+
+.markdown-preview-view.software-engineering-note .callout-title,
+.markdown-source-view.software-engineering-note .callout-title,
+.markdown-preview-view.software-engineering-exercises .callout-title,
+.markdown-source-view.software-engineering-exercises .callout-title {
+  gap: 0.48em;
+  letter-spacing: 0.018em;
+}
+
+.markdown-preview-view.software-engineering-note .callout-content > :first-child,
+.markdown-preview-view.software-engineering-exercises .callout-content > :first-child {
+  margin-top: 0.35em;
+}
+
+.markdown-preview-view.software-engineering-note .callout-content > :last-child,
+.markdown-preview-view.software-engineering-exercises .callout-content > :last-child {
+  margin-bottom: 0.35em;
+}
+
+.software-engineering-note .callout[data-callout="definition"] {
+  --callout-color: 47, 111, 179;
+  --callout-icon: lucide-book-open;
+  background: linear-gradient(105deg, rgba(47, 111, 179, 0.13), rgba(47, 111, 179, 0.035));
+}
+
+.software-engineering-note .callout[data-callout="important"] {
+  --callout-color: 190, 132, 38;
+  --callout-icon: lucide-star;
+  background: linear-gradient(105deg, rgba(190, 132, 38, 0.13), rgba(190, 132, 38, 0.035));
+}
+
+.software-engineering-note .callout[data-callout="example"] {
+  --callout-color: 62, 150, 110;
+  --callout-icon: lucide-flask-conical;
+  background: linear-gradient(105deg, rgba(62, 150, 110, 0.12), rgba(62, 150, 110, 0.03));
+}
+
+.software-engineering-note .callout[data-callout="warning"] {
+  --callout-color: 198, 92, 60;
+  --callout-icon: lucide-triangle-alert;
+  background: linear-gradient(105deg, rgba(198, 92, 60, 0.12), rgba(198, 92, 60, 0.03));
+}
+
+.software-engineering-note .callout[data-callout="summary"] {
+  --callout-color: 120, 100, 190;
+  --callout-icon: lucide-clipboard-list;
+  background: linear-gradient(105deg, rgba(120, 100, 190, 0.12), rgba(120, 100, 190, 0.03));
+}
+
+.software-engineering-note .callout[data-callout="info"] {
+  --callout-color: 70, 130, 200;
+  --callout-icon: lucide-info;
+  background: linear-gradient(105deg, rgba(70, 130, 200, 0.11), rgba(70, 130, 200, 0.03));
+}
+
+.software-engineering-note .callout[data-callout="question"] {
+  --callout-color: 116, 125, 140;
+  --callout-icon: lucide-circle-help;
+  background: color-mix(in srgb, var(--background-secondary) 50%, transparent);
+}
+
+/* 代码、公式与表格形成独立阅读层。 */
+.markdown-preview-view.software-engineering-note pre,
+.markdown-preview-view.software-engineering-exercises pre {
+  margin: 1.35em 0 1.65em;
+  border: 1px solid var(--se-border);
+  border-radius: 11px;
+  box-shadow: 0 5px 18px color-mix(in srgb, var(--background-modifier-box-shadow) 18%, transparent);
+}
+
+.markdown-preview-view.software-engineering-note pre code,
+.markdown-preview-view.software-engineering-exercises pre code {
+  line-height: 1.65;
+}
+
+.markdown-preview-view.software-engineering-note code:not(pre code),
+.markdown-preview-view.software-engineering-exercises code:not(pre code) {
+  padding: 0.11em 0.34em;
+  border: 1px solid var(--se-border);
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--code-background) 88%, var(--se-soft));
+  color: color-mix(in srgb, var(--code-normal) 86%, var(--se-accent));
+}
+
+.markdown-preview-view.software-engineering-note .math-block {
+  margin: 1.25em 0;
+  padding: 0.72em 1em;
+  border: 1px solid var(--se-border);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--background-secondary) 42%, transparent);
+}
+
+.markdown-preview-view.software-engineering-note table,
+.markdown-preview-view.software-engineering-exercises table {
+  width: 100%;
+  margin: 1.35em 0 1.85em;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--se-border);
+  border-radius: 11px;
+  box-shadow: 0 4px 16px color-mix(in srgb, var(--background-modifier-box-shadow) 17%, transparent);
+}
+
+.markdown-preview-view.software-engineering-note table:not(.ge-note-table),
+.markdown-preview-view.software-engineering-exercises table:not(.ge-note-table) {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.markdown-preview-view.software-engineering-note th,
+.markdown-preview-view.software-engineering-exercises th {
+  background: linear-gradient(180deg, var(--se-soft-strong), var(--se-soft));
+  color: var(--text-normal);
+  font-weight: 700;
+  letter-spacing: 0.018em;
+}
+
+.markdown-preview-view.software-engineering-note th,
+.markdown-preview-view.software-engineering-note td,
+.markdown-preview-view.software-engineering-exercises th,
+.markdown-preview-view.software-engineering-exercises td {
+  min-width: 7.2em;
+  padding: 0.66em 0.82em;
+  vertical-align: top;
+  line-height: 1.65;
+}
+
+.markdown-preview-view.software-engineering-note th,
+.markdown-preview-view.software-engineering-exercises th {
+  white-space: nowrap;
+}
+
+.markdown-preview-view.software-engineering-note tbody tr:nth-child(even),
+.markdown-preview-view.software-engineering-exercises tbody tr:nth-child(even) {
+  background: color-mix(in srgb, var(--background-secondary) 46%, transparent);
+}
+
+.markdown-preview-view.software-engineering-note tbody tr:hover,
+.markdown-preview-view.software-engineering-exercises tbody tr:hover {
+  background: var(--se-soft);
+}
+
+/* 教材插图：为日后贴图预留统一的圆角、留白与阴影。 */
+.markdown-preview-view.software-engineering-note .image-embed img,
+.markdown-preview-view.software-engineering-note img {
+  display: block;
+  max-width: min(100%, 920px);
+  height: auto;
+  margin: 1.45em auto 0.9em;
+  padding: clamp(4px, 0.8vw, 10px);
+  border: 1px solid var(--se-border);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: var(--se-shadow);
+}
+
+.markdown-preview-view.software-engineering-note p:has(> .image-embed:not(.ge-image-unit)),
+.markdown-preview-view.software-engineering-exercises p:has(> .image-embed:not(.ge-image-unit)) {
+  text-align: center;
+}
+
+.markdown-preview-view.software-engineering-note blockquote:not(.callout) {
+  margin: 1.25em 0;
+  padding: 0.25em 1em;
+  border-left: 4px solid var(--se-border-strong);
+  color: var(--text-muted);
+  background: var(--se-surface);
+}
+
+.markdown-preview-view.software-engineering-note hr,
+.markdown-preview-view.software-engineering-exercises hr {
+  height: 1px;
+  margin: 1.8em auto;
+  border: 0;
+  background: linear-gradient(90deg, transparent, var(--se-border) 14%, var(--se-border) 86%, transparent);
+}
+
+/* 题目库：章标题像分区封面，题型标题像标签页。 */
+.markdown-preview-view.software-engineering-exercises h2,
+.markdown-source-view.software-engineering-exercises .HyperMD-header-2 {
+  margin-top: 2.8em;
+  padding: 0.62em 0.82em;
+  border-top: 3px solid var(--se-accent);
+  border-left: 1px solid var(--se-border);
+  border-right: 1px solid var(--se-border);
+  border-bottom: 1px solid var(--se-border);
+  border-radius: 11px;
+  background: linear-gradient(100deg, var(--se-soft-strong), transparent 78%);
+  color: color-mix(in srgb, var(--text-normal) 84%, var(--se-accent));
+  font-weight: 760;
+  letter-spacing: 0.02em;
+}
+
+.markdown-preview-view.software-engineering-exercises h2:first-of-type {
+  margin-top: 1.3em;
+}
+
+.markdown-preview-view.software-engineering-exercises h3,
+.markdown-source-view.software-engineering-exercises .HyperMD-header-3 {
+  display: inline-block;
+  margin-top: 1.8em;
+  margin-bottom: 0.55em;
+  padding: 0.3em 0.72em;
+  border: 1px solid color-mix(in srgb, var(--se-accent-2) 28%, var(--se-border));
+  border-left: 4px solid var(--se-accent-2);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--se-accent-2) 8%, transparent);
+  color: color-mix(in srgb, var(--text-normal) 88%, var(--se-accent-2));
+  font-weight: 700;
+}
+
+.markdown-preview-view.software-engineering-exercises p {
+  margin-block: 0.6em;
+  text-align: left;
+}
+
+.markdown-preview-view.software-engineering-exercises h3 + p {
+  margin-top: 0.25em;
+}
+
+@media (max-width: 760px) {
+  .markdown-preview-view.software-engineering-note h1,
+  .markdown-preview-view.software-engineering-exercises h1 {
+    font-size: 1.85em;
+  }
+
+  .markdown-preview-view.software-engineering-note h2 {
+    padding-right: 0.38em;
+    font-size: 1.34em;
+  }
+
+  .markdown-preview-view.software-engineering-note p {
+    text-align: left;
+  }
+
+  .markdown-preview-view.software-engineering-note table,
+  .markdown-preview-view.software-engineering-exercises table {
+    scrollbar-width: thin;
+  }
+
+  .markdown-preview-view.software-engineering-note th,
+  .markdown-preview-view.software-engineering-note td,
+  .markdown-preview-view.software-engineering-exercises th,
+  .markdown-preview-view.software-engineering-exercises td {
+    min-width: 7.5em;
+  }
+}
+
+@media print {
+  .markdown-preview-view.software-engineering-note .callout,
+  .markdown-preview-view.software-engineering-note table,
+  .markdown-preview-view.software-engineering-note img,
+  .markdown-preview-view.software-engineering-note pre,
+  .markdown-preview-view.software-engineering-exercises .callout,
+  .markdown-preview-view.software-engineering-exercises table,
+  .markdown-preview-view.software-engineering-exercises pre {
+    box-shadow: none;
+  }
+
+  .markdown-preview-view.software-engineering-note h2,
+  .markdown-preview-view.software-engineering-note h3,
+  .markdown-preview-view.software-engineering-exercises h2,
+  .markdown-preview-view.software-engineering-exercises h3 {
+    break-after: avoid;
+  }
+}

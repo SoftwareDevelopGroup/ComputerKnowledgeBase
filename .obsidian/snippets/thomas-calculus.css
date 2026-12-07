@@ -42,16 +42,19 @@
 }
 
 .markdown-preview-view.thomas-calculus table {
-  display: block;
   width: max-content;
   min-width: 100%;
-  max-width: 100%;
   margin: 1.3em 0 1.7em;
-  overflow-x: auto;
   border: 1px solid var(--thomas-border);
   border-radius: 8px;
   border-collapse: separate;
   border-spacing: 0;
+}
+
+.markdown-preview-view.thomas-calculus table:not(.ge-note-table) {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 .markdown-preview-view.thomas-calculus th {
@@ -64,12 +67,16 @@
   vertical-align: top;
 }
 
-/* 阅读视图：图片嵌入独占一行并水平居中。 */
+/* 插图留白与原生嵌入的排版。 */
 .markdown-preview-view.thomas-calculus .image-embed {
+  margin-block: 1.3em 0.8em;
+}
+
+.markdown-preview-view.thomas-calculus .image-embed:not(.ge-image-unit) {
   display: block;
   width: fit-content;
   max-width: 100%;
-  margin: 1.3em auto 0.8em;
+  margin-inline: auto;
   text-align: center;
 }
 
@@ -84,13 +91,13 @@
   border-radius: 6px;
 }
 
-/* 实时预览：保留 Obsidian 的图片宽度语法，同时居中嵌入块。 */
-.markdown-source-view.thomas-calculus .cm-line:has(.image-embed),
-.markdown-source-view.thomas-calculus .cm-embed-block:has(.image-embed) {
+/* 未应用笔记图片布局的嵌入块。 */
+.markdown-source-view.thomas-calculus .cm-line:has(.image-embed):not(:has(.ge-image-unit)),
+.markdown-source-view.thomas-calculus .cm-embed-block:has(.image-embed):not(:has(.ge-image-unit)) {
   text-align: center;
 }
 
-.markdown-source-view.thomas-calculus .image-embed {
+.markdown-source-view.thomas-calculus .image-embed:not(.ge-image-unit) {
   display: inline-block;
   max-width: 100%;
 }
@@ -107,8 +114,12 @@
 .markdown-preview-view.thomas-calculus .math-block,
 .markdown-preview-view.thomas-calculus .mermaid,
 .markdown-preview-view.thomas-calculus pre {
-  overflow-x: auto;
   border-radius: 8px;
+}
+
+.markdown-preview-view.thomas-calculus .mermaid,
+.markdown-preview-view.thomas-calculus pre {
+  overflow-x: auto;
 }
 
 .markdown-preview-view.thomas-calculus hr {

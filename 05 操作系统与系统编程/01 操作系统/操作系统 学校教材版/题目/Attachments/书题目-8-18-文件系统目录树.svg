@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="410" viewBox="0 0 650 410" role="img">
+<title>C 和 D 两个用户目录与共享文件</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#52657c"/></marker></defs>
+<rect width="100%" height="100%" rx="10" fill="#f8fafc"/>
+<g fill="#172b42" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="274" y="20" width="102" height="32" rx="5" fill="#d8e9ff" stroke="#52657c"/><text x="325" y="36" dominant-baseline="middle" text-anchor="middle" font-size="15">根目录</text>
+<polyline points="325,52 46,89" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="325,52 117,89" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="325,52 218,89" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="325,52 485,89" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="218,117 170,153" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="218,117 268,153" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="485,117 412,153" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="485,117 563,153" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="412,181 412,220" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="412,248 366,288" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="412,248 458,288" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="170,181 170,215" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="563,181 524,215" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="563,181 606,215" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="366,316 366,354" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M243 102 C318 111 276 361 346 373" fill="none" stroke="#52657c" stroke-width="1.5" stroke-dasharray="5 5" marker-end="url(#a)"/>
+<rect x="21" y="89" width="50" height="28" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="46" y="103" dominant-baseline="middle" text-anchor="middle" font-size="15">A</text>
+<rect x="92" y="89" width="50" height="28" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="117" y="103" dominant-baseline="middle" text-anchor="middle" font-size="15">B</text>
+<rect x="193" y="89" width="50" height="28" rx="5" fill="#d8e9ff" stroke="#52657c"/><text x="218" y="103" dominant-baseline="middle" text-anchor="middle" font-size="15">C</text>
+<rect x="460" y="89" width="50" height="28" rx="5" fill="#d8e9ff" stroke="#52657c"/><text x="485" y="103" dominant-baseline="middle" text-anchor="middle" font-size="15">D</text>
+<rect x="145" y="153" width="50" height="28" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="170" y="167" dominant-baseline="middle" text-anchor="middle" font-size="15">E</text>
+<rect x="243" y="153" width="50" height="28" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="268" y="167" dominant-baseline="middle" text-anchor="middle" font-size="15">F</text>
+<rect x="387" y="153" width="50" height="28" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="412" y="167" dominant-baseline="middle" text-anchor="middle" font-size="15">G</text>
+<rect x="538" y="153" width="50" height="28" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="563" y="167" dominant-baseline="middle" text-anchor="middle" font-size="15">H</text>
+<rect x="387" y="220" width="50" height="28" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="412" y="234" dominant-baseline="middle" text-anchor="middle" font-size="15">I</text>
+<rect x="341" y="288" width="50" height="28" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="366" y="302" dominant-baseline="middle" text-anchor="middle" font-size="15">J</text>
+<rect x="433" y="288" width="50" height="28" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="458" y="302" dominant-baseline="middle" text-anchor="middle" font-size="15">K</text>
+<circle cx="170" cy="234" r="19" fill="#d5f2e3" stroke="#52657c"/><text x="170" y="234" dominant-baseline="middle" text-anchor="middle" font-size="15">f1</text>
+<circle cx="524" cy="234" r="19" fill="#d5f2e3" stroke="#52657c"/><text x="524" y="234" dominant-baseline="middle" text-anchor="middle" font-size="15">f2</text>
+<circle cx="606" cy="234" r="19" fill="#d5f2e3" stroke="#52657c"/><text x="606" y="234" dominant-baseline="middle" text-anchor="middle" font-size="15">f3</text>
+<circle cx="366" cy="373" r="19" fill="#d5f2e3" stroke="#52657c"/><text x="366" y="373" dominant-baseline="middle" text-anchor="middle" font-size="15">f4</text>
+</g>
+</svg>

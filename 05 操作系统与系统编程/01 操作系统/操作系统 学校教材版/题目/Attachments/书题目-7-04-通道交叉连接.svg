@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290" role="img">
+<title>存储器通过两个通道和两个控制器连接到四个设备</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#52657c"/></marker></defs>
+<rect width="100%" height="100%" rx="10" fill="#f8fafc"/>
+<g fill="#172b42" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="24" y="122" width="100" height="40" rx="5" fill="#e9eef5" stroke="#52657c"/><text x="74" y="142" dominant-baseline="middle" text-anchor="middle" font-size="15">存储器</text>
+<rect x="166" y="62" width="92" height="36" rx="5" fill="#d8e9ff" stroke="#52657c"/><text x="212" y="80" dominant-baseline="middle" text-anchor="middle" font-size="15">通道 1</text>
+<rect x="166" y="190" width="92" height="36" rx="5" fill="#d8e9ff" stroke="#52657c"/><text x="212" y="208" dominant-baseline="middle" text-anchor="middle" font-size="15">通道 2</text>
+<polyline points="124,133 145,133 145,80 166,80" fill="none" stroke="#52657c" stroke-width="1.5"/>
+<polyline points="124,151 145,151 145,208 166,208" fill="none" stroke="#52657c" stroke-width="1.5"/>
+<rect x="365" y="62" width="114" height="36" rx="5" fill="#d5f2e3" stroke="#52657c"/><text x="422" y="80" dominant-baseline="middle" text-anchor="middle" font-size="15">设备控制器 1</text>
+<rect x="365" y="190" width="114" height="36" rx="5" fill="#d5f2e3" stroke="#52657c"/><text x="422" y="208" dominant-baseline="middle" text-anchor="middle" font-size="15">设备控制器 2</text>
+<polyline points="258,80 365,80" fill="none" stroke="#52657c" stroke-width="1.5"/>
+<polyline points="258,208 365,208" fill="none" stroke="#52657c" stroke-width="1.5"/>
+<polyline points="278,80 278,225 365,225" fill="none" stroke="#52657c" stroke-width="1.5"/>
+<circle cx="278" cy="80" r="3" fill="#52657c"/>
+<polyline points="314,208 314,98 365,98" fill="none" stroke="#52657c" stroke-width="1.5"/>
+<circle cx="314" cy="208" r="3" fill="#52657c"/>
+<polyline points="479,80 508,80 508,34 646,34" fill="none" stroke="#52657c" stroke-width="1.5"/>
+<polyline points="479,208 558,208 558,50 646,50" fill="none" stroke="#52657c" stroke-width="1.5"/>
+<polyline points="508,80 508,220 646,220" fill="none" stroke="#52657c" stroke-width="1.5"/>
+<polyline points="558,208 558,236 646,236" fill="none" stroke="#52657c" stroke-width="1.5"/>
+<rect x="646" y="27" width="88" height="31" rx="5" fill="#ffe9bc" stroke="#52657c"/><text x="690" y="42.5" dominant-baseline="middle" text-anchor="middle" font-size="15">设备 1</text>
+<rect x="646" y="89" width="88" height="31" rx="5" fill="#ffe9bc" stroke="#52657c"/><text x="690" y="104.5" dominant-baseline="middle" text-anchor="middle" font-size="15">设备 2</text>
+<rect x="646" y="151" width="88" height="31" rx="5" fill="#ffe9bc" stroke="#52657c"/><text x="690" y="166.5" dominant-baseline="middle" text-anchor="middle" font-size="15">设备 3</text>
+<rect x="646" y="213" width="88" height="31" rx="5" fill="#ffe9bc" stroke="#52657c"/><text x="690" y="228.5" dominant-baseline="middle" text-anchor="middle" font-size="15">设备 4</text>
+<polyline points="508,96 646,96" fill="none" stroke="#52657c" stroke-width="1.5"/>
+<circle cx="508" cy="96" r="3" fill="#52657c"/>
+<polyline points="558,112 646,112" fill="none" stroke="#52657c" stroke-width="1.5"/>
+<circle cx="558" cy="112" r="3" fill="#52657c"/>
+<polyline points="508,158 646,158" fill="none" stroke="#52657c" stroke-width="1.5"/>
+<circle cx="508" cy="158" r="3" fill="#52657c"/>
+<polyline points="558,174 646,174" fill="none" stroke="#52657c" stroke-width="1.5"/>
+<circle cx="558" cy="174" r="3" fill="#52657c"/>
+<circle cx="508" cy="80" r="3" fill="#52657c"/>
+<circle cx="558" cy="208" r="3" fill="#52657c"/>
+</g>
+</svg>

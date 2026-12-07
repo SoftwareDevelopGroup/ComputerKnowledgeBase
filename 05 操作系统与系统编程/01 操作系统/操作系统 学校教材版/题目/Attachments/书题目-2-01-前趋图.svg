@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 185" width="650" height="185" role="img">
+<title>S1 和 S2 都先于 S3，S3 先于 S4</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#52657c"/></marker></defs>
+<rect width="100%" height="100%" rx="10" fill="#f8fafc"/>
+<g fill="#172b42" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="24" y="25" width="150" height="40" rx="5" fill="#cce1ff" stroke="#52657c"/><text x="99" y="45" text-anchor="middle" dominant-baseline="middle" font-size="15">S₁　a = x + y</text><rect x="24" y="119" width="150" height="40" rx="5" fill="#cce1ff" stroke="#52657c"/><text x="99" y="139" text-anchor="middle" dominant-baseline="middle" font-size="15">S₂　b = z + 1</text><path d="M174 45 L275 85" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#arrow)"/><path d="M174 139 L275 99" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#arrow)"/><rect x="275" y="72" width="150" height="42" rx="5" fill="#c9edda" stroke="#52657c"/><text x="350" y="93" text-anchor="middle" dominant-baseline="middle" font-size="15">S₃　c = a − b</text><path d="M425 93 L476 93" fill="none" stroke="#52657c" stroke-width="1.5" marker-end="url(#arrow)"/><rect x="477" y="72" width="149" height="42" rx="5" fill="#ffe3af" stroke="#52657c"/><text x="551.5" y="93" text-anchor="middle" dominant-baseline="middle" font-size="15">S₄　w = c + 1</text>
+</g>
+</svg>
